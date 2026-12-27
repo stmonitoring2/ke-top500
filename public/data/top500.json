@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T05:51:21.263Z",
+  "generated_at_utc": "2026-12-27T05:42:28.925Z",
   "tz": "+03:00",
   "items": [
     {
@@ -20,9 +20,9 @@
       "channel_url": "https://www.youtube.com/channel/UCa2gldA2ivhzMwIJRA5683w",
       "latest_video_id": "1yGyKiActUc",
       "latest_video_title": "This Woman’s Dark Revelations Will Make You Understand How Deeply Our Past Shapes Who We Become |LNN",
-      "latest_video_published_at": "2026-12-22T07:00:18Z",
+      "latest_video_published_at": "2026-12-22T07:00:18+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/1yGyKiActUc/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 3,
@@ -40,21 +40,21 @@
       "channel_id": "UCdYjYt4YGhEbCGMv1fbv0pg",
       "channel_name": "Ebru TV Kenya",
       "channel_url": "https://www.youtube.com/channel/UCdYjYt4YGhEbCGMv1fbv0pg",
-      "latest_video_id": "ISNt5sqoAKU",
-      "latest_video_title": "Mimi Nataka Sleepover, Wewe Unaprefer Sherehe! | Closure | New Episode",
-      "latest_video_published_at": "2026-12-25T17:30:11+00:00",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/ISNt5sqoAKU/hqdefault.jpg",
-      "source": "rss"
+      "latest_video_id": "DM6nF-IQ7mE",
+      "latest_video_title": "Hii Christmas Sitaki Kuwa Single, Nataka Mtu Wa Kunipea Joto! |Perfectmatch| DATE 2",
+      "latest_video_published_at": "2026-12-27T04:10:14Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/DM6nF-IQ7mE/hqdefault.jpg",
+      "source": "api"
     },
     {
       "rank": 5,
       "channel_id": "UC_9xRXWjRrz_Jy7SWhUnBBw",
       "channel_name": "Obinna TV Extra",
       "channel_url": "https://www.youtube.com/channel/UC_9xRXWjRrz_Jy7SWhUnBBw",
-      "latest_video_id": "rN5wZyDOGtA",
-      "latest_video_title": "COUPLE OF THE YEAR GHETTO",
-      "latest_video_published_at": "2026-12-25T11:10:29Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/rN5wZyDOGtA/hqdefault.jpg",
+      "latest_video_id": "g-4-InZ-0wQ",
+      "latest_video_title": "WILL YOU MARRY ME",
+      "latest_video_published_at": "2026-12-26T12:59:43Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/g-4-InZ-0wQ/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -73,10 +73,10 @@
       "channel_id": "UCZ6r5PvXtieU9L0B2vh_ekg",
       "channel_name": "Kenya Diaspora Media USA",
       "channel_url": "https://www.youtube.com/channel/UCZ6r5PvXtieU9L0B2vh_ekg",
-      "latest_video_id": "XDfF8RoQaqo",
-      "latest_video_title": "Christmas Gift for the Idps from well wishers and AJ Kanyoko Foundation",
-      "latest_video_published_at": "2026-12-25T08:30:38Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/XDfF8RoQaqo/hqdefault.jpg",
+      "latest_video_id": "R9skvaVUm6U",
+      "latest_video_title": "GOD SHOWED UP!! Rain Suddenly Falls as We Praise at Kagacha’s Home!",
+      "latest_video_published_at": "2026-12-26T18:22:00Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/R9skvaVUm6U/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -108,9 +108,9 @@
       "channel_url": "https://www.youtube.com/channel/UChQXn6sL9ENIpA74qqPG1HA",
       "latest_video_id": "3OQJe8YRvLE",
       "latest_video_title": "The97sPodcast Episode 45 - KoNSTiPeSHoN🤮",
-      "latest_video_published_at": "2026-12-21T18:45:02Z",
+      "latest_video_published_at": "2026-12-21T18:45:02+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/3OQJe8YRvLE/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 11,
@@ -128,10 +128,10 @@
       "channel_id": "UCSVT1XTcae5Flp94OODu4mw",
       "channel_name": "The Obinnaz",
       "channel_url": "https://www.youtube.com/channel/UCSVT1XTcae5Flp94OODu4mw",
-      "latest_video_id": "OjjHB2HgD6I",
-      "latest_video_title": "HABIBI AND HABWANA WELCOME TO DUBAI",
-      "latest_video_published_at": "2026-12-24T18:50:30Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/OjjHB2HgD6I/hqdefault.jpg",
+      "latest_video_id": "ppy6D8foXNc",
+      "latest_video_title": "FIRST TRIP TO DUBAI - The Obinnaz",
+      "latest_video_published_at": "2026-12-26T15:00:10Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/ppy6D8foXNc/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -139,10 +139,10 @@
       "channel_id": "UC5h4-WH0LAV4CWs380yM33A",
       "channel_name": "Iko Nini Podcast",
       "channel_url": "https://www.youtube.com/channel/UC5h4-WH0LAV4CWs380yM33A",
-      "latest_video_id": "fNe_9Jm0o48",
-      "latest_video_title": "\"Wait Till We Take Power, You'll Cry!\" 😳 Eddie Butita Answers Back | Iko Nini",
-      "latest_video_published_at": "2026-12-26T05:00:02Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/fNe_9Jm0o48/hqdefault.jpg",
+      "latest_video_id": "59L7YkMhIaw",
+      "latest_video_title": "\"I've Never Found Butita Funny!\" 😂 Eddie Butita Reads Mean Tweets | Iko Nini",
+      "latest_video_published_at": "2026-12-26T15:00:23Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/59L7YkMhIaw/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -150,10 +150,10 @@
       "channel_id": "UCcs_Wg2z1Dx0kZMqp_vQVPw",
       "channel_name": "Kenyan Magazine TV",
       "channel_url": "https://www.youtube.com/channel/UCcs_Wg2z1Dx0kZMqp_vQVPw",
-      "latest_video_id": "fI8TPaFqx9E",
-      "latest_video_title": "Listen to Kalonzo Musyoka's CHRISTMAS Messages to Kenyans from his Karen Home",
-      "latest_video_published_at": "2026-12-25T06:37:01Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/fI8TPaFqx9E/hqdefault.jpg",
+      "latest_video_id": "n7lRw010Djw",
+      "latest_video_title": "LIVE🔴STANDSTILL as Linda Mwananchi hold Mega Rally in Kakamega | Sifuna, Natembeya, Khalwale, Osotsi",
+      "latest_video_published_at": "2026-12-27T04:21:37Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/n7lRw010Djw/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -161,10 +161,10 @@
       "channel_id": "UCtnEZfBxtAiH0_W1pleUxBg",
       "channel_name": "MBCI TV OFFICIAL",
       "channel_url": "https://www.youtube.com/channel/UCtnEZfBxtAiH0_W1pleUxBg",
-      "latest_video_id": "KS9KV3s5x4o",
-      "latest_video_title": "CHRIST BECAME POOR FOR OUR SAKE || APOSTLE JOHN KIMANI WILLIAM",
-      "latest_video_published_at": "2026-12-24T15:20:52Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/KS9KV3s5x4o/hqdefault.jpg",
+      "latest_video_id": "n-8xaIU4KdA",
+      "latest_video_title": "THE PRAYER YOU MUST PRAY BEFORE THE YEAR ENDS | Bishop Philip Topisia",
+      "latest_video_published_at": "2026-12-27T05:10:09Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/n-8xaIU4KdA/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -196,9 +196,9 @@
       "channel_url": "https://www.youtube.com/channel/UCfdQZXHsR1L2g4jDrMmVMTw",
       "latest_video_id": "VYgE95_ZNms",
       "latest_video_title": "These Grammy Nominations Are Terrible",
-      "latest_video_published_at": "2026-11-30T02:00:34Z",
+      "latest_video_published_at": "2026-11-30T02:00:34+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/VYgE95_ZNms/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 19,
@@ -227,10 +227,10 @@
       "channel_id": "UC9xBLAzNAgV9SfnJuXhGnOw",
       "channel_name": "CTA - Cleaning The Airwaves",
       "channel_url": "https://www.youtube.com/channel/UC9xBLAzNAgV9SfnJuXhGnOw",
-      "latest_video_id": "EhfrSjtqGHE",
-      "latest_video_title": "EP5 | THE WOMAN REWRITING NAIROBI'S LIBRARY STORY | ANGELA WACHUKA | THE PLAY HOUSE",
-      "latest_video_published_at": "2026-12-24T17:03:24Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/EhfrSjtqGHE/hqdefault.jpg",
+      "latest_video_id": "uaejPXOx7-0",
+      "latest_video_title": "EP5 | THE AWAKENING OF RIGGA | RIGGA | THE PLAY HOUSE",
+      "latest_video_published_at": "2026-12-26T23:00:10Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/uaejPXOx7-0/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -240,9 +240,9 @@
       "channel_url": "https://www.youtube.com/channel/UCjNFc8360TekuY2zacw5Piw",
       "latest_video_id": "5_9VOJTeJAc",
       "latest_video_title": "Nameless X Okello Max - TOP DOLLAR (official Video)",
-      "latest_video_published_at": "2026-07-08T07:00:35Z",
+      "latest_video_published_at": "2026-07-08T07:00:35+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/5_9VOJTeJAc/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 23,
@@ -251,9 +251,9 @@
       "channel_url": "https://www.youtube.com/channel/UCE3KVkSH1GwUtAAMcVcJ3QQ",
       "latest_video_id": "giGsKVHpQSI",
       "latest_video_title": "MSFX vs MATATA: Who Wins the Challenge Showdown? 🔥",
-      "latest_video_published_at": "2026-12-25T06:00:18Z",
+      "latest_video_published_at": "2026-12-25T06:00:18+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/giGsKVHpQSI/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 24,
@@ -282,11 +282,11 @@
       "channel_id": "UCQFnIxX1vwsqW7MPcJdYTeg",
       "channel_name": "Faith TV Kenya",
       "channel_url": "https://www.youtube.com/channel/UCQFnIxX1vwsqW7MPcJdYTeg",
-      "latest_video_id": "2rJBGd2Qswk",
-      "latest_video_title": "Harrison K. Ng'ang'a • Why Jesus' Birth Happened In The Night • Christmas Service - 2026 • CFF",
-      "latest_video_published_at": "2026-12-25T08:18:39Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/2rJBGd2Qswk/hqdefault.jpg",
-      "source": "api"
+      "latest_video_id": "kxLuEgcgvDc",
+      "latest_video_title": "Harrison K. Ng’ang’a • How To Return To God • Sunday Early Morning Service • CFF Chemichemi",
+      "latest_video_published_at": "2026-12-27T05:33:16+00:00",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/kxLuEgcgvDc/hqdefault.jpg",
+      "source": "rss"
     },
     {
       "rank": 27,
@@ -304,10 +304,10 @@
       "channel_id": "UCR3vMYVjtOA9vg_gLnjU9Aw",
       "channel_name": "Twinshangout Kenya",
       "channel_url": "https://www.youtube.com/channel/UCR3vMYVjtOA9vg_gLnjU9Aw",
-      "latest_video_id": "wq2Ci117K5Q",
-      "latest_video_title": "White America STUNNED That Black Americans Still Aren't Coming Out To PROTEST Or COMPLAIN #us",
-      "latest_video_published_at": "2026-12-25T19:00:33Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/wq2Ci117K5Q/hqdefault.jpg",
+      "latest_video_id": "CWhExX7tB3A",
+      "latest_video_title": "White America STUNNED  After Discovering This TRUTH About The Black Community| TheyTRIED to HideThis",
+      "latest_video_published_at": "2026-12-26T21:00:00Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/CWhExX7tB3A/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -315,10 +315,10 @@
       "channel_id": "UCE0YXdRyT9WC96KZfn7C9mQ",
       "channel_name": "Ramogi TV Kenya",
       "channel_url": "https://www.youtube.com/channel/UCE0YXdRyT9WC96KZfn7C9mQ",
-      "latest_video_id": "j8mmK0ArrfU",
-      "latest_video_title": "Mirima Live | 25/12/2026",
-      "latest_video_published_at": "2026-12-25T19:12:59Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/j8mmK0ArrfU/hqdefault.jpg",
+      "latest_video_id": "wjTF7fmXMgg",
+      "latest_video_title": "Tugo opira nobagi mar jiwo talanta rowere Bangladesh, Mombasa",
+      "latest_video_published_at": "2026-12-26T16:51:54Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/wjTF7fmXMgg/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -326,11 +326,11 @@
       "channel_id": "UCFjDXCjGIhYyAYI_zF-a9iA",
       "channel_name": "The BOLD",
       "channel_url": "https://www.youtube.com/channel/UCFjDXCjGIhYyAYI_zF-a9iA",
-      "latest_video_id": "t55IU38SpdM",
-      "latest_video_title": "OBURU Health Concern amid Rushed Political Activities to Bolster Ruto's ODM Hopes",
-      "latest_video_published_at": "2026-12-25T16:17:36Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/t55IU38SpdM/hqdefault.jpg",
-      "source": "api"
+      "latest_video_id": "acBW0Qg94Wk",
+      "latest_video_title": "REJECTED! Bukhungu Rally CUT-SHORT as Atwoli is CHASED by angry Sifuna Crowd in Kakamega-Raw Footage",
+      "latest_video_published_at": "2026-12-26T20:03:35+00:00",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/acBW0Qg94Wk/hqdefault.jpg",
+      "source": "rss"
     },
     {
       "rank": 31,
@@ -359,11 +359,11 @@
       "channel_id": "UC4mbONFfAIvBwPRIz8YxVTA",
       "channel_name": "Kenyan Beast",
       "channel_url": "https://www.youtube.com/channel/UC4mbONFfAIvBwPRIz8YxVTA",
-      "latest_video_id": "wjrGEEG1FVs",
-      "latest_video_title": "White Americans In Total Fear As Native Americans Begin Taking Back Their Country",
-      "latest_video_published_at": "2026-12-25T23:00:16Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/wjrGEEG1FVs/hqdefault.jpg",
-      "source": "api"
+      "latest_video_id": "14rvCPkoDmQ",
+      "latest_video_title": "Trump And White America Left Paralysed As Black People Showed Their Real Power",
+      "latest_video_published_at": "2026-12-26T18:00:04+00:00",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/14rvCPkoDmQ/hqdefault.jpg",
+      "source": "rss"
     },
     {
       "rank": 34,
@@ -392,10 +392,10 @@
       "channel_id": "UCud-qHWBJbBytc08LW59vSQ",
       "channel_name": "KUTV Kenya",
       "channel_url": "https://www.youtube.com/channel/UCud-qHWBJbBytc08LW59vSQ",
-      "latest_video_id": "Cx1RI9oSAqI",
-      "latest_video_title": "Focus on Health team wishes you a Merry Christmas and a healthy, happy New Year 2027. Stay blessed!",
-      "latest_video_published_at": "2026-12-24T18:29:47Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/Cx1RI9oSAqI/hqdefault.jpg",
+      "latest_video_id": "BjIBR1oNaIE",
+      "latest_video_title": "Mkusanyiko wa maonyesho ya kilimo, ASK Nairobi 2026",
+      "latest_video_published_at": "2026-12-26T22:08:43Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/BjIBR1oNaIE/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -458,10 +458,10 @@
       "channel_id": "UCfy9aswLTfmuqcNylgMbUrA",
       "channel_name": "Constable Kenya TV",
       "channel_url": "https://www.youtube.com/channel/UCfy9aswLTfmuqcNylgMbUrA",
-      "latest_video_id": "mi2TE6dVFbA",
-      "latest_video_title": "MAPYA IKULU ZOTE MAMA SAMIA HAINGII TENA",
-      "latest_video_published_at": "2026-12-26T05:24:52Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/mi2TE6dVFbA/hqdefault.jpg",
+      "latest_video_id": "hrSEZS-lpZM",
+      "latest_video_title": "IKULU YAKOSA IMEVURUGWA YAKOSA AMANI MABOMU YAMEKUA MENGI",
+      "latest_video_published_at": "2026-12-26T12:32:30Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/hrSEZS-lpZM/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -469,10 +469,10 @@
       "channel_id": "UCJaAEKdF09P5dXJ6jUZOt2A",
       "channel_name": "Obinna Tv Sports",
       "channel_url": "https://www.youtube.com/channel/UCJaAEKdF09P5dXJ6jUZOt2A",
-      "latest_video_id": "pFQNvwJdVFE",
-      "latest_video_title": "DO YOU THINK LAVIA IS BETTER THAN CAICEDO ?",
-      "latest_video_published_at": "2026-12-23T14:00:08Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/pFQNvwJdVFE/hqdefault.jpg",
+      "latest_video_id": "0e5BBZcZTbM",
+      "latest_video_title": "5K CASH PRIZE! WHO IS THE QUEEN OF JUGGLING? | WAMAMA PEPETANGA EP 53",
+      "latest_video_published_at": "2026-12-26T12:00:08Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/0e5BBZcZTbM/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -526,19 +526,19 @@
       "channel_url": "https://www.youtube.com/channel/UCrPp9IdWW25xZzBQOqo9bxg",
       "latest_video_id": "0Mq7K8n3X2Q",
       "latest_video_title": "25 December 2026",
-      "latest_video_published_at": "2026-12-25T08:34:20Z",
+      "latest_video_published_at": "2026-12-25T08:34:20+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/0Mq7K8n3X2Q/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 49,
       "channel_id": "UCquxoW1DZM_FkQbuWhFLcNw",
       "channel_name": "Chizzi Podcast",
       "channel_url": "https://www.youtube.com/channel/UCquxoW1DZM_FkQbuWhFLcNw",
-      "latest_video_id": "wjkaIU3uF0o",
-      "latest_video_title": "Kartella Maicy Buys Her Boyfriend Manucho The Young Baller A Brand New Mazda Atenza For Christmas",
-      "latest_video_published_at": "2026-12-25T16:00:46Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/wjkaIU3uF0o/hqdefault.jpg",
+      "latest_video_id": "5nr6lFOeolM",
+      "latest_video_title": "MCA Tricky Embarrasses Ruto's BFF And Tutam Protagonist Butita In An Online Battle",
+      "latest_video_published_at": "2026-12-26T16:26:43Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/5nr6lFOeolM/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -592,9 +592,9 @@
       "channel_url": "https://www.youtube.com/channel/UC8imWY2k_ODydqKfqqSZyYw",
       "latest_video_id": "IeZODCc70z0",
       "latest_video_title": "Fearless Rigathi Gachagua Tells It All In One Interview With Geff Koinange At His Karen Home | P3",
-      "latest_video_published_at": "2026-11-30T15:35:19Z",
+      "latest_video_published_at": "2026-11-30T15:35:19+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/IeZODCc70z0/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 55,
@@ -612,10 +612,10 @@
       "channel_id": "UCo2vwTYsxM2gVJGAsuqgzwg",
       "channel_name": "Elevate TV Kenya",
       "channel_url": "https://www.youtube.com/channel/UCo2vwTYsxM2gVJGAsuqgzwg",
-      "latest_video_id": "UGpu_lYBNQI",
-      "latest_video_title": "𝗦𝗣𝗘𝗖𝗜𝗔𝗟 𝗖𝗛𝗥𝗜𝗦𝗧𝗠𝗔𝗦 𝗦𝗘𝗥𝗩𝗜𝗖𝗘 𝗹𝗹 𝟮𝟱𝘁𝗵 𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟮𝟬𝟮𝟲 𝗹𝗹 𝗠𝗶𝗻𝗶𝘀𝘁𝗲𝗿 𝗦𝗮𝗺𝘂𝗲𝗹 𝗠𝗮𝗿𝗲𝘁𝗲",
-      "latest_video_published_at": "2026-12-25T21:56:28Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/UGpu_lYBNQI/hqdefault.jpg",
+      "latest_video_id": "C7ZDgE-9HlY",
+      "latest_video_title": "𝗨𝗡𝗗𝗘𝗥𝗦𝗧𝗔𝗡𝗗𝗜𝗡𝗚 𝗧𝗛𝗘 𝗠𝗔𝗥𝗥𝗜𝗔𝗚𝗘 𝗖𝗢𝗩𝗘𝗡𝗔𝗡𝗧 - 𝐏𝐀𝐑𝐓 𝟐 𝗹𝗹 𝗥𝗲𝘃 𝗣𝗮𝘁𝗿𝗶𝗰𝗸 𝗡𝘆𝗮𝗴𝗮 𝗹𝗹 𝗜𝗕𝗟𝗖",
+      "latest_video_published_at": "2026-12-27T05:00:35Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/C7ZDgE-9HlY/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -636,9 +636,9 @@
       "channel_url": "https://www.youtube.com/channel/UCEJxeFWQ7Jm1ERznzqjkaMw",
       "latest_video_id": "jLFFHQ5PvhY",
       "latest_video_title": "The Apartment Is Only Half the Story | Inside Kileleshwa",
-      "latest_video_published_at": "2026-12-19T05:00:21Z",
+      "latest_video_published_at": "2026-12-19T05:00:21+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/jLFFHQ5PvhY/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 59,
@@ -689,11 +689,11 @@
       "channel_id": "UC8mzAHGc6_oc-NMMjAhgzyQ",
       "channel_name": "Two Peas In A Pod",
       "channel_url": "https://www.youtube.com/channel/UC8mzAHGc6_oc-NMMjAhgzyQ",
-      "latest_video_id": "j_2t33PPnuk",
-      "latest_video_title": "Bien: “I’m going to be a superstar” 🌟 #Shorts",
-      "latest_video_published_at": "2026-12-25T15:30:36+00:00",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/j_2t33PPnuk/hqdefault.jpg",
-      "source": "rss"
+      "latest_video_id": "aGO-mKahJX8",
+      "latest_video_title": "Were the lions in Bien’s video real? 🦁 #Shorts",
+      "latest_video_published_at": "2026-12-26T16:30:27Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/aGO-mKahJX8/hqdefault.jpg",
+      "source": "api"
     },
     {
       "rank": 64,
@@ -713,9 +713,9 @@
       "channel_url": "https://www.youtube.com/channel/UChRrSmiVqvh-FIwL9emXqzw",
       "latest_video_id": "RZ4WFWa6JFY",
       "latest_video_title": "Your mum and your dad, who do you love the most 🥹.       #teens #dancechallenge #dc #tiktok",
-      "latest_video_published_at": "2026-09-02T20:55:27Z",
+      "latest_video_published_at": "2026-09-02T20:55:27+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/RZ4WFWa6JFY/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 66,
@@ -724,19 +724,19 @@
       "channel_url": "https://www.youtube.com/channel/UCvwba35FEavz4kkmbZLG4Pw",
       "latest_video_id": "Hb3mkQUB55E",
       "latest_video_title": "Can’t get enough of this!! #gospelmusic #worshipmusic",
-      "latest_video_published_at": "2026-12-07T17:03:49Z",
+      "latest_video_published_at": "2026-12-07T17:03:49+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/Hb3mkQUB55E/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 67,
       "channel_id": "UCcUMipJ0CCxB7Ujq7VFxchw",
       "channel_name": "Islamically Correct Podcast",
       "channel_url": "https://www.youtube.com/channel/UCcUMipJ0CCxB7Ujq7VFxchw",
-      "latest_video_id": "eYhbE_dCMU8",
-      "latest_video_title": "Our guest shares a strong perspective on the relationship between conventional banking and riba, cha",
-      "latest_video_published_at": "2026-12-25T07:02:10Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/eYhbE_dCMU8/hqdefault.jpg",
+      "latest_video_id": "EFJEHOPKMwM",
+      "latest_video_title": "Do The Work You’re Not Paid For, The Money Will Follow! | Isaq Kassam",
+      "latest_video_published_at": "2026-12-26T13:00:35Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/EFJEHOPKMwM/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -746,9 +746,9 @@
       "channel_url": "https://www.youtube.com/channel/UCbGBRThoVcM1EdOtkxIxQJw",
       "latest_video_id": "U722fco4wX0",
       "latest_video_title": "MATUKIO YA LEO",
-      "latest_video_published_at": "2026-12-16T19:44:33Z",
+      "latest_video_published_at": "2026-12-16T19:44:33+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/U722fco4wX0/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 69,
@@ -757,9 +757,9 @@
       "channel_url": "https://www.youtube.com/channel/UCPFeDo5dKpVmF_5zoMkyXSw",
       "latest_video_id": "g2jEtqdgTR4",
       "latest_video_title": "Buckle Up For Nigeria’s Election Clash Africa's Cartel Labs & ECOWAS Moving on Regional Terror Force",
-      "latest_video_published_at": "2026-12-13T08:03:35Z",
+      "latest_video_published_at": "2026-12-13T08:03:35+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/g2jEtqdgTR4/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 70,
@@ -790,9 +790,9 @@
       "channel_url": "https://www.youtube.com/channel/UCc0aPEt8MS0ZfelNyzws1rg",
       "latest_video_id": "xlSiCydDijw",
       "latest_video_title": "From Aspiring Runner to Community Coach: Emmanuel’s Journey in Iten, Kenya",
-      "latest_video_published_at": "2026-10-08T11:00:30+00:00",
+      "latest_video_published_at": "2026-10-08T11:00:30Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/xlSiCydDijw/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 73,
@@ -832,10 +832,10 @@
       "channel_id": "UC0Md-XJjWLRfZOapfo5Kvqg",
       "channel_name": "Kenya News Cast",
       "channel_url": "https://www.youtube.com/channel/UC0Md-XJjWLRfZOapfo5Kvqg",
-      "latest_video_id": "U4ziMpK2k4w",
-      "latest_video_title": "Kalonzo takes this opportinity to adress the issues that kenyans face and how to deal with it",
-      "latest_video_published_at": "2026-12-24T23:24:04Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/U4ziMpK2k4w/hqdefault.jpg",
+      "latest_video_id": "8nqpsEpDgcc",
+      "latest_video_title": "LIVE : Linda Mwanainchi ,Sifuna,Osotsi,Mwangaza,Pauline ,Wamboka Storm Kakamega holds MaJor Rally",
+      "latest_video_published_at": "2026-12-27T05:28:13Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/8nqpsEpDgcc/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -1030,11 +1030,11 @@
       "channel_id": "UCFCQigjFbo06Uc-V6oy0sQA",
       "channel_name": "The 3 in Tune Podcast.",
       "channel_url": "https://www.youtube.com/channel/UCFCQigjFbo06Uc-V6oy0sQA",
-      "latest_video_id": "9QTs1dfRWMM",
-      "latest_video_title": "Stop Making Me Touch Your Face😭 #breakingthestigma #podcast #trythatinasmalltown #kenyanpodcast",
-      "latest_video_published_at": "2026-12-23T09:34:34Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/9QTs1dfRWMM/hqdefault.jpg",
-      "source": "api"
+      "latest_video_id": "KCnosSrCvGI",
+      "latest_video_title": "EP. 07 | The Struggle of Finding Love When You’re Blind",
+      "latest_video_published_at": "2026-12-26T06:43:20+00:00",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/KCnosSrCvGI/hqdefault.jpg",
+      "source": "rss"
     },
     {
       "rank": 95,
@@ -1052,10 +1052,10 @@
       "channel_id": "UC9q80fOND1eg6joBit_SSXg",
       "channel_name": "The Real Deal Podcast KENYA",
       "channel_url": "https://www.youtube.com/channel/UC9q80fOND1eg6joBit_SSXg",
-      "latest_video_id": "s2jaDbAmCUM",
-      "latest_video_title": "Joyce korir fully prepared to capture the Bomet central constituency seat from Richard kilel",
-      "latest_video_published_at": "2026-12-26T05:22:29Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/s2jaDbAmCUM/hqdefault.jpg",
+      "latest_video_id": "Alcjr8Iq_n8",
+      "latest_video_title": "Jayden mworia mbugua memorial service full video;The life lived though short",
+      "latest_video_published_at": "2026-12-27T04:29:18Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/Alcjr8Iq_n8/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -1074,11 +1074,11 @@
       "channel_id": "UCqgfNsU7zKQvxtCNNI9g0QA",
       "channel_name": "IN THE QUIET PODCAST",
       "channel_url": "https://www.youtube.com/channel/UCqgfNsU7zKQvxtCNNI9g0QA",
-      "latest_video_id": "6gFqfuHrdfY",
-      "latest_video_title": "Chasing opportunities vs attracting them",
-      "latest_video_published_at": "2026-12-25T08:51:46Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/6gFqfuHrdfY/hqdefault.jpg",
-      "source": "api"
+      "latest_video_id": "vcByWxjP0q0",
+      "latest_video_title": "Gentle Reminder | Healing Sound | birds singing",
+      "latest_video_published_at": "2026-12-26T06:33:48+00:00",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/vcByWxjP0q0/hqdefault.jpg",
+      "source": "rss"
     },
     {
       "rank": 99,
@@ -1098,9 +1098,9 @@
       "channel_url": "https://www.youtube.com/channel/UCIGbpXwcx9KaWYD89uY9CrA",
       "latest_video_id": "Ki_jeVstV88",
       "latest_video_title": "WILLIE OEBA   MTUKUFU LIES OFFICIAL VIDEO",
-      "latest_video_published_at": "2026-12-14T19:16:22+00:00",
+      "latest_video_published_at": "2026-12-14T19:16:22Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/Ki_jeVstV88/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 101,
@@ -1120,9 +1120,9 @@
       "channel_url": "https://www.youtube.com/channel/UCum5Ggsd4uv0qRkAMCBDJZw",
       "latest_video_id": "ZJpxvreNXqA",
       "latest_video_title": "MADANDA EVERYWHERE | MAFOREIGN PODCAST. #shorts",
-      "latest_video_published_at": "2025-12-15T16:03:43Z",
+      "latest_video_published_at": "2025-12-15T16:03:43+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/ZJpxvreNXqA/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 103,
@@ -1164,9 +1164,9 @@
       "channel_url": "https://www.youtube.com/channel/UCfwlEIqxgh3uhKCaDhR9GOg",
       "latest_video_id": "ZG-Tmmbn1a4",
       "latest_video_title": "CHUKA KENYAN PRINCE SPOILS PENTAGON podcast HOSTS",
-      "latest_video_published_at": "2026-04-25T13:21:03Z",
+      "latest_video_published_at": "2026-04-25T13:21:03+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/ZG-Tmmbn1a4/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 107,
@@ -1241,9 +1241,9 @@
       "channel_url": "https://www.youtube.com/channel/UC6_o7YsIcYWnbkqxlWCIpeQ",
       "latest_video_id": "88uxkpMalgg",
       "latest_video_title": "life won't wait for wake up and start #youtubeshorts",
-      "latest_video_published_at": "2026-12-20T11:00:41Z",
+      "latest_video_published_at": "2026-12-20T11:00:41+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/88uxkpMalgg/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 114,
@@ -1307,9 +1307,9 @@
       "channel_url": "https://www.youtube.com/channel/UCYsb3AJx2YTkiMHi3Gn7oHA",
       "latest_video_id": "Vn1eY7z6e1Q",
       "latest_video_title": "Betting on Yourself and Building a Real Estate Empire",
-      "latest_video_published_at": "2026-02-20T14:23:50Z",
+      "latest_video_published_at": "2026-02-20T14:23:50+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/Vn1eY7z6e1Q/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 120,
@@ -1340,9 +1340,9 @@
       "channel_url": "https://www.youtube.com/channel/UCDcj63orAsaNYQhyX3JOq2Q",
       "latest_video_id": "3ITSOSLog04",
       "latest_video_title": "VIPAJI MONDAY SHOWREEL",
-      "latest_video_published_at": "2017-10-16T12:25:02+00:00",
+      "latest_video_published_at": "2017-10-16T12:25:02Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/3ITSOSLog04/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 123,
@@ -1406,9 +1406,9 @@
       "channel_url": "https://www.youtube.com/channel/UCYd_vSHLvmx6jpTlSNUqLYw",
       "latest_video_id": "eNa54JASkcg",
       "latest_video_title": "Soft Life or Real Love? Gen Z vs Millennial Relationships in Kenya",
-      "latest_video_published_at": "2026-12-24T17:35:52Z",
+      "latest_video_published_at": "2026-12-24T17:35:52+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/eNa54JASkcg/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 129,
@@ -1494,9 +1494,9 @@
       "channel_url": "https://www.youtube.com/channel/UCBXNAw9j3esMX7HIOSSNvAQ",
       "latest_video_id": "dHZZDdSaURU",
       "latest_video_title": "Can Sport Improve Mental Health? | The Power of Sport, Judo & Resilience",
-      "latest_video_published_at": "2026-11-07T11:00:08Z",
+      "latest_video_published_at": "2026-11-07T11:00:08+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/dHZZDdSaURU/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 137,
@@ -1549,9 +1549,9 @@
       "channel_url": "https://www.youtube.com/channel/UC9SnsF4x-VJgByNSRLp7nBQ",
       "latest_video_id": "IrlXhGmhWVc",
       "latest_video_title": "Episode 1 : Reasons, Effects & Solutions of not being outspoken in a relationship.",
-      "latest_video_published_at": "2022-04-25T10:08:13+00:00",
+      "latest_video_published_at": "2022-04-25T10:08:13Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/IrlXhGmhWVc/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 142,
@@ -1582,19 +1582,19 @@
       "channel_url": "https://www.youtube.com/channel/UCxrnuPpbDqF-xfhxETgOXZw",
       "latest_video_id": "966p3SLjzN0",
       "latest_video_title": "GALAXY PODCAST SN1 EP 9 ( VISUAL ARTISTRY  &  MAKE UP )",
-      "latest_video_published_at": "2020-03-04T15:54:01Z",
+      "latest_video_published_at": "2020-03-04T15:54:01+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/966p3SLjzN0/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 145,
       "channel_id": "UC2rC4e5vD5Eedq7uLhB7i7Q",
       "channel_name": "TPM TV AIRWAVES KENYA",
       "channel_url": "https://www.youtube.com/channel/UC2rC4e5vD5Eedq7uLhB7i7Q",
-      "latest_video_id": "KwF1GprMPC0",
-      "latest_video_title": "THE STAR//SUNDAY SERVICE",
-      "latest_video_published_at": "2026-12-20T22:49:58Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/KwF1GprMPC0/hqdefault.jpg",
+      "latest_video_id": "-PrmGBgdVpE",
+      "latest_video_title": "ARUBAH WORSHIP EXPERIENCE",
+      "latest_video_published_at": "2026-12-26T23:20:35Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/-PrmGBgdVpE/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -1648,9 +1648,9 @@
       "channel_url": "https://www.youtube.com/channel/UCf3tfnXNENhHnxXI4k1iZZA",
       "latest_video_id": "Bfo9ae3zdK0",
       "latest_video_title": "Episode 3, Moses Kemibaro, Dotsavvy Africa",
-      "latest_video_published_at": "2023-06-29T11:40:32Z",
+      "latest_video_published_at": "2023-06-29T11:40:32+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/Bfo9ae3zdK0/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 151,
@@ -1659,9 +1659,9 @@
       "channel_url": "https://www.youtube.com/channel/UCdp9DRuJWjawaUnlIgkUIWw",
       "latest_video_id": "9cICTRZ1NGI",
       "latest_video_title": "THE TIDE KIAMBU 🔥🔥💯",
-      "latest_video_published_at": "2026-10-07T13:19:20+00:00",
+      "latest_video_published_at": "2026-10-07T13:19:20Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/9cICTRZ1NGI/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 152,
@@ -1725,9 +1725,9 @@
       "channel_url": "https://www.youtube.com/channel/UC7JDXnv4ZHhFZ5XsBnf9evA",
       "latest_video_id": "J4FjHQjwkAk",
       "latest_video_title": "PLEAD II LAUNCH LIVE STREAM",
-      "latest_video_published_at": "2023-05-10T20:29:11+00:00",
+      "latest_video_published_at": "2023-05-10T20:29:11Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/J4FjHQjwkAk/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 158,
@@ -1791,9 +1791,9 @@
       "channel_url": "https://www.youtube.com/channel/UCYi4QdrP-vPkbJ2rN0Pb35g",
       "latest_video_id": "wBXGYnuk7VQ",
       "latest_video_title": "klta podcast episode 5: Meet Kamba Benga musician #mwiyendei Boyz Band",
-      "latest_video_published_at": "2025-07-09T14:32:09+00:00",
+      "latest_video_published_at": "2025-07-09T14:32:09Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/wBXGYnuk7VQ/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 164,
@@ -1833,10 +1833,10 @@
       "channel_id": "UCZ6TNSz0KVIB88cF51u3t0A",
       "channel_name": "BAL TV KENYA",
       "channel_url": "https://www.youtube.com/channel/UCZ6TNSz0KVIB88cF51u3t0A",
-      "latest_video_id": "ctJHdKugAa0",
-      "latest_video_title": "24 December 2026",
-      "latest_video_published_at": "2026-12-24T19:25:11Z",
-      "latest_video_thumbnail": "https://i.ytimg.com/vi/ctJHdKugAa0/hqdefault.jpg",
+      "latest_video_id": "8XXhpL2ufzw",
+      "latest_video_title": "LIVE FROM BUKHUNGU STADIUM! RUTO, MUDAVADI & ATWOLI IN KAKAMEGA",
+      "latest_video_published_at": "2026-12-27T00:08:29Z",
+      "latest_video_thumbnail": "https://i.ytimg.com/vi/8XXhpL2ufzw/hqdefault.jpg",
       "source": "api"
     },
     {
@@ -1845,7 +1845,7 @@
       "channel_name": "Satanic Youth Kenya (SatanicYK Podcast)",
       "channel_url": "https://www.youtube.com/channel/UCWdsFturp5YUvVzpx32lY0w",
       "latest_video_id": "h3M5aHtZ2Y0",
-      "latest_video_title": "SatanYK EP LXXVIX Independent Thought Often Labeled As Rebellion",
+      "latest_video_title": "SatanYK EP LXXIX Independent Thought Often Labeled As Rebellion",
       "latest_video_published_at": "2026-11-12T22:10:13Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/h3M5aHtZ2Y0/hqdefault.jpg",
       "source": "api"
@@ -1879,9 +1879,9 @@
       "channel_url": "https://www.youtube.com/channel/UCI-IWUbmBSkYUccMNVnj7QQ",
       "latest_video_id": "NhicayNZLtE",
       "latest_video_title": "As men we are the currency",
-      "latest_video_published_at": "2026-09-29T18:20:55Z",
+      "latest_video_published_at": "2026-09-29T18:20:55+00:00",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/NhicayNZLtE/hqdefault.jpg",
-      "source": "api"
+      "source": "rss"
     },
     {
       "rank": 172,
@@ -1967,9 +1967,9 @@
       "channel_url": "https://www.youtube.com/channel/UCW8XhYEn2T8SIa2dF-vrxDw",
       "latest_video_id": "2FuSz9SFQtU",
       "latest_video_title": "26 June 2026",
-      "latest_video_published_at": "2026-06-26T16:05:31+00:00",
+      "latest_video_published_at": "2026-06-26T16:05:31Z",
       "latest_video_thumbnail": "https://i.ytimg.com/vi/2FuSz9SFQtU/hqdefault.jpg",
-      "source": "rss"
+      "source": "api"
     },
     {
       "rank": 180,
